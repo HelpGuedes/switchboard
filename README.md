@@ -1,8 +1,9 @@
-# Switchboard
+# Claude Desktop Switchboard with Pimoroni Keypad
 
+![Alt text](./imgs/cover.webp "Optional hover tooltip")
 **A 4×4 light-up status board for your Claude sessions.**
 
-Switchboard turns a Raspberry Pi Pico with a Pimoroni Pico RGB Keypad Base into a desk-side status panel for [Claude Code](https://claude.com/claude-code) and the Claude desktop app. Every key is one session: its LED shows what that session is doing, and pressing the key jumps straight to it.
+This project turns a Raspberry Pi Pico with a Pimoroni Pico RGB Keypad Base into a desk-side status panel for [Claude Code](https://claude.com/claude-code) and the Claude desktop app. Every key is one session: its LED shows what that session is doing, and pressing the key jumps straight to it.
 
 Like an old telephone switchboard: a lamp lights when a line needs attention, and a key press puts you through.
 
